@@ -4,67 +4,67 @@
 class Gitkb < Formula
   desc "Git-native knowledge base with AI-powered code intelligence"
   homepage "https://github.com/gitkb/gitkb-releases"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-darwin-arm64.tar.gz"
-      sha256 "7ab83fa6ede09ef26cdccd92f84b377ac7028ec5e193c6c48da2bb114864b6e6"
+      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-darwin-arm64.tar.gz"
+      sha256 "f9643e16572c8ccae50e8cf3d8d57752d5503bd9cbbcc010a956f43b2339eefd"
 
       resource "git-kb-code" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-code-darwin-arm64.tar.gz"
-        sha256 "d49cd1878001c4a3e114a106b23a473cee9967163bf70ce8cb1de2f8309bb8fc"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-code-darwin-arm64.tar.gz"
+        sha256 "abfd38bad0643f9bbea5fdbdb66c90670ca1741f8c50d912c3aeac85f4271e2a"
       end
 
       resource "git-kb-semantic" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-semantic-darwin-arm64.tar.gz"
-        sha256 "0562dbfa7868f6f9464aee1ebc31f2e8eb8e19fee0d18e7ec8bf290068d058ec"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-semantic-darwin-arm64.tar.gz"
+        sha256 "e6b1c408e26170fa281ea4349fef2264a5990b5592b4d6361b980c4b162ab937"
       end
     end
     on_intel do
-      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-darwin-x64.tar.gz"
-      sha256 "bb8cda7214b9691c948515fb6cd7b38c692af8b83551ceada739d295f254f213"
+      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-darwin-x64.tar.gz"
+      sha256 "0cb2faf7a878deaaf524f719979bb4487b74fe9031b58f00ebd201af113ba103"
 
       resource "git-kb-code" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-code-darwin-x64.tar.gz"
-        sha256 "3ddb80477a20e042319dcd40735dce9e13a27443b321a6163b9809f5fb0f4bc6"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-code-darwin-x64.tar.gz"
+        sha256 "77c049415c15c196a444085ecd4d3f4b65f1aef42033969e4829e28213b1c0e5"
       end
 
       resource "git-kb-semantic" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-semantic-darwin-x64.tar.gz"
-        sha256 "c3d294bafe1ee0675f0e4f3129bbcaa05c87b91dc5b97a3519eb2bb8466d34bb"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-semantic-darwin-x64.tar.gz"
+        sha256 "d39623f7df577cadafaabea0d9a518c8e7837deda57874b8cef0495cf060207a"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-linux-arm64.tar.gz"
-      sha256 "1e95480a85c87bf5a32c6f86d3e9ee88da945974cf3c166b45f627c7063961df"
+      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-linux-arm64.tar.gz"
+      sha256 "dc7d2c90a078a499a6ec3d95fdf93e6efe5661e46db7d7566a415251ed0d71ae"
 
       resource "git-kb-code" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-code-linux-arm64.tar.gz"
-        sha256 "be1bef0189343c4938d50b79d0f50e521e6da28d90ab02f2b1f23401a0924c11"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-code-linux-arm64.tar.gz"
+        sha256 "e1db3aea4d5cfedc284ef945f55e93eb884c3d7a02fdd11ab913cf0e25ff33f7"
       end
 
       resource "git-kb-semantic" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-semantic-linux-arm64.tar.gz"
-        sha256 "aaf61768cb9ea52e094010db1aa4c99f957e2f637d67b0820657119ced1c584f"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-semantic-linux-arm64.tar.gz"
+        sha256 "16c8f49b043d83d39dba503bb6f93820dc9cb560bfe97f7cc3873854fc7ec707"
       end
     end
     on_intel do
-      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-linux-x64.tar.gz"
-      sha256 "ae1a3f335844ac5085d83d1686f1cca09df1df76af1e3adf278e2460cbeb79eb"
+      url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-linux-x64.tar.gz"
+      sha256 "58f7bcb962c0af18e292fec167f95d253ab2f2aff738dd4e269cd1133a6170f5"
 
       resource "git-kb-code" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-code-linux-x64.tar.gz"
-        sha256 "46e6078a85fcc517a31454f9eee5b8acb2a7e1f0301dd85a2cdc9a88c7a77f79"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-code-linux-x64.tar.gz"
+        sha256 "a8563436ba537c88d4f84fd9e11c9473a5b09d98c91c91d9a42e052a53b49473"
       end
 
       resource "git-kb-semantic" do
-        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.0/gitkb-semantic-linux-x64.tar.gz"
-        sha256 "8838c84be759ec77c2f2fef9bff5f3d99977dc5e708cf27d800b546dae60feff"
+        url "https://github.com/gitkb/gitkb-releases/releases/download/v1.0.1/gitkb-semantic-linux-x64.tar.gz"
+        sha256 "a61525552c5ce284f20f8a2df44e72b6ece7af16c89776963b7f034fc532aaa7"
       end
     end
   end
