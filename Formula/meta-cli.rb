@@ -4,28 +4,28 @@
 class MetaCli < Formula
   desc "Multi-repo management CLI with AI integration"
   homepage "https://github.com/gitkb/meta"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/gitkb/meta/releases/download/v#{version}/meta-darwin-arm64.tar.gz"
-      sha256 "ba348120291b26323e02f175618ce856f4f071dd06855b135886319533a31965"
+      sha256 "7568d2691bf2aeb18ff4bd43b1a033ddb24f81967e5a5e11ef41adac724559b3"
     end
     on_intel do
       url "https://github.com/gitkb/meta/releases/download/v#{version}/meta-darwin-x64.tar.gz"
-      sha256 "987a7b773816b1d9dd6b1f4ff34f3c4765155ecb22d8e9bb44f8b9b1d64bd960"
+      sha256 "21d1e1c121e82b93b84784d2aa38b7ad595d302de93ada060ccbfba232266952"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/gitkb/meta/releases/download/v#{version}/meta-linux-arm64.tar.gz"
-      sha256 "e0c4ced689ec15b666d8ae15791e4471f6ba9537975b768a62319fc8deb83f8c"
+      sha256 "3be644fa5482885c413f67213b43800b9df01353a9a8af788ccbaf9b93bd56c2"
     end
     on_intel do
       url "https://github.com/gitkb/meta/releases/download/v#{version}/meta-linux-x64.tar.gz"
-      sha256 "cee9c9e9b47456d3537f4f0364ab1218b62a21f6fbe5b70464da2e5ae9e76a8e"
+      sha256 "f107f85c57f1850dc5bbb770af6adec0806f9fea7fb9eacc5c3de22393134a36"
     end
   end
 
