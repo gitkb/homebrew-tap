@@ -1,28 +1,28 @@
 class Atc < Formula
   desc "Air Traffic Control — agent orchestrator for AI coding agents"
   homepage "https://github.com/gitkb/atc-releases"
-  version "0.3.5"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gitkb/atc-releases/releases/download/v0.3.5/atc-darwin-arm64.tar.gz"
-      sha256 "2269ba22d337e45e3a3c0bab5eaf7e7a71faded0f17ec4980988af931b1a7e94"
+      url "https://github.com/gitkb/atc-releases/releases/download/v0.4.0/atc-darwin-arm64.tar.gz"
+      sha256 "c94c535ed29ec7cc627994e498bc5ff959ff4e77de6ccda4a5295e65c7839e3b"
     end
     on_intel do
-      url "https://github.com/gitkb/atc-releases/releases/download/v0.3.5/atc-darwin-x64.tar.gz"
-      sha256 "80c36900b33f36989c169944a2c0b7a58592a2ae536e43d8c3eb6e39702b7024"
+      url "https://github.com/gitkb/atc-releases/releases/download/v0.4.0/atc-darwin-x64.tar.gz"
+      sha256 "d02282438b2f8ab442b46b618c5a1dfee74c63a045c1f19af6b20285834345a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gitkb/atc-releases/releases/download/v0.3.5/atc-linux-arm64.tar.gz"
-      sha256 "1a3daba930cd5ff4dbd38ee6ed06a5b0006e53f975383218df2fbbbcb4d0af01"
+      url "https://github.com/gitkb/atc-releases/releases/download/v0.4.0/atc-linux-arm64.tar.gz"
+      sha256 "19a998801c97ff639002503110fafc87e00fff6e221becddb8966dc99e2274b4"
     end
     on_intel do
-      url "https://github.com/gitkb/atc-releases/releases/download/v0.3.5/atc-linux-x64.tar.gz"
-      sha256 "689ce76414cfb9ea5f7d74810efad0b737c5a3153ce53301868f39b46562b342"
+      url "https://github.com/gitkb/atc-releases/releases/download/v0.4.0/atc-linux-x64.tar.gz"
+      sha256 "6e513bca38068140a6b5d958b85e210b06f19afe868ab3e9f442efd2b3bc705e"
     end
   end
 
